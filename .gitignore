@@ -1,0 +1,11 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# FEMM solution files (large, regenerated on every run)
+*.ans
